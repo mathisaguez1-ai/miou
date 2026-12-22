@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ChatRoux" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#E64A2E</item>
+        <item name="android:windowBackground">#BFE8F5</item>
+        <item name="android:navigationBarColor">#F7E7C6</item>
+        <item name="android:statusBarColor">#BFE8F5</item>
+    </style>
+</resources>
